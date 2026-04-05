@@ -1,0 +1,14 @@
+{
+  "name": "aos_project3 (gRPC / MapReduce)",
+  "image": "murs006/aos_project3",
+  "workspaceFolder": "/workspaces/project4_template",
+  "remoteUser": "root",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools"
+      ]
+    }
+  }
+}
