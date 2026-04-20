@@ -1,0 +1,42 @@
+[
+{
+  "directory": "/workspaces/project4_template/build/src",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/workspaces/project4_template/build/src -std=gnu++17 -o CMakeFiles/p4protolib.dir/masterworker.pb.cc.o -c /workspaces/project4_template/build/src/masterworker.pb.cc",
+  "file": "/workspaces/project4_template/build/src/masterworker.pb.cc"
+},
+{
+  "directory": "/workspaces/project4_template/build/src",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/workspaces/project4_template/build/src -std=gnu++17 -o CMakeFiles/p4protolib.dir/masterworker.grpc.pb.cc.o -c /workspaces/project4_template/build/src/masterworker.grpc.pb.cc",
+  "file": "/workspaces/project4_template/build/src/masterworker.grpc.pb.cc"
+},
+{
+  "directory": "/workspaces/project4_template/build/src",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/workspaces/project4_template/external/include -I/workspaces/project4_template/build/src -std=gnu++17 -o CMakeFiles/mapreducelib.dir/mapreduce.cc.o -c /workspaces/project4_template/src/mapreduce.cc",
+  "file": "/workspaces/project4_template/src/mapreduce.cc"
+},
+{
+  "directory": "/workspaces/project4_template/build/src",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/workspaces/project4_template/external/include -I/workspaces/project4_template/build/src -std=gnu++17 -o CMakeFiles/mapreducelib.dir/mapreduce_impl.cc.o -c /workspaces/project4_template/src/mapreduce_impl.cc",
+  "file": "/workspaces/project4_template/src/mapreduce_impl.cc"
+},
+{
+  "directory": "/workspaces/project4_template/build/src",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/workspaces/project4_template/external/include -I/workspaces/project4_template/build/src -std=gnu++17 -o CMakeFiles/mr_workerlib.dir/mr_task_factory.cc.o -c /workspaces/project4_template/src/mr_task_factory.cc",
+  "file": "/workspaces/project4_template/src/mr_task_factory.cc"
+},
+{
+  "directory": "/workspaces/project4_template/build/src",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/workspaces/project4_template/external/include -I/workspaces/project4_template/build/src -std=gnu++17 -o CMakeFiles/mr_workerlib.dir/run_worker.cc.o -c /workspaces/project4_template/src/run_worker.cc",
+  "file": "/workspaces/project4_template/src/run_worker.cc"
+},
+{
+  "directory": "/workspaces/project4_template/build/test",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/workspaces/project4_template/external/include -I/workspaces/project4_template/build/src -std=gnu++17 -o CMakeFiles/mrdemo.dir/main.cc.o -c /workspaces/project4_template/test/main.cc",
+  "file": "/workspaces/project4_template/test/main.cc"
+},
+{
+  "directory": "/workspaces/project4_template/build/test",
+  "command": "/usr/bin/c++ -DCARES_STATICLIB -I/workspaces/project4_template/external/include -I/workspaces/project4_template/build/src -std=gnu++17 -o CMakeFiles/mr_worker.dir/user_tasks.cc.o -c /workspaces/project4_template/test/user_tasks.cc",
+  "file": "/workspaces/project4_template/test/user_tasks.cc"
+}
+]
